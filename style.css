@@ -1,0 +1,173 @@
+/* --- BASIC RESETS --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial Black', sans-serif;
+  background-color: #ffffff;
+  padding: 20px 50px;
+}
+
+/* --- TYPOGRAPHY --- */
+h1 { font-size: 55px; line-height: 1.1; color: #000000; }
+h2 { font-size: 24px; }
+h3 { font-size: 28px; margin-bottom: 30px; }
+h4 { font-size: 18px; margin-top: 15px; color: #000000; }
+p { font-family: Arial, sans-serif; color: #666666; font-size: 14px; }
+
+/* --- NAVIGATION --- */
+.navbar {
+  margin-bottom: 40px;
+}
+
+.logo {
+  float: left;
+}
+
+.navbar nav {
+  float: right;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: #000000;
+  font-size: 14px;
+}
+
+a:hover {
+  color: #ebd96b; /* Simple color swap on hover */
+}
+
+.btn-signup {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 8px 18px;
+  border-radius: 5px;
+}
+
+/* --- HERO SECTION --- */
+.hero-container {
+  clear: both;
+  background-color: #f3f3f3;
+  border-radius: 30px;
+  padding: 50px;
+  height: 480px;
+}
+
+.hero-text {
+  float: left;
+  width: 50%;
+  margin-top: 30px;
+}
+
+.highlight {
+  background-color: #ebd96b;
+  padding: 0 5px;
+}
+
+.hero-text p {
+  margin: 20px 0;
+  font-size: 16px;
+}
+
+.btn-shop {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 12px 28px;
+  font-size: 14px;
+  border: none; /* No ugly default button borders */
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-shop:hover {
+  background-color: #ebd96b;
+  color: #000000;
+}
+
+.hero-image {
+  float: right;
+  width: 45%;
+  height: 110%;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* --- BRANDS STRIP --- */
+.brands-bar {
+ 
+    
+  background-color: #ebd96b;
+  margin: 40px 0;
+  padding: 25px;
+  text-align: center;
+}
+
+.brands-bar span {
+  margin: 0 30px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* --- PRODUCT ARRIVALS --- */
+.new-arrivals {
+  clear: both;
+  margin-top: 50px;
+}
+
+.grid {
+  width: 100%;
+}
+
+.card {
+  float: left;
+  width: 31%;
+  margin-right: 3.5%;
+}
+
+.card:last-child {
+  margin-right: 0; /* Keeps the last card from dropping down */
+}
+
+.card img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 20px; /* Rounded corners for the clothing items */
+}
+
+.card p {
+  font-weight: bold;
+  margin-top: 5px;
+}
+.cool-btn1 {
+  background-color: #cea008; 
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;       
+        width: 1500px;
+}
+
+
+.cool-btn:hover1 {
+  background-color: #d4840d;
+}
